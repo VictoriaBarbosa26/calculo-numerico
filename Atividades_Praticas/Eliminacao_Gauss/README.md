@@ -1,16 +1,25 @@
- <div align="center">
+# 📘 Atividade — Eliminação de Gauss
 
-# 📘 Atividade - Eliminação de Gauss
+<div align="center">
 
-### 📐 Cálculo Numérico
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:422006,35:B45309,70:F59E0B,100:FDE68A&height=220&section=header&text=Eliminação%20de%20Gauss&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cálculo%20Numérico%20%7C%20Métodos%20Numéricos&descSize=16&descAlignY=60" width="100%"/>
 
-<img src="./eliminacao_gauss.gif" width="600px">
+<img src="https://img.shields.io/badge/UNIFESP-Universidade%20Federal-92400E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TURMA-NB-B45309?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PYTHON-Programação-F59E0B?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE%20COLAB-Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
 
-<br>
+<br/>
 
-👩‍🎓 **Victoria Antônia Brito Barbosa**  
-🏫 **Turno: Noturno**  
+👩‍🎓 **Victoria Antônia Brito Barbosa**
+
+🏫 **Turno: Noturno**
+
 🎓 **Bacharelado em Ciência e Tecnologia — UNIFESP**
+
+<br/>
+
+<img src="./eliminacao_gauss.gif" width="600px"/>
 
 </div>
 
@@ -18,70 +27,67 @@
 
 ## 📖 Sobre a atividade
 
-A atividade **Eliminação de Gauss** foi desenvolvida individualmente na disciplina de **Cálculo Numérico**, com foco na implementação do método numérico utilizado para resolver sistemas de equações lineares.
+Implementação do método da **Eliminação de Gauss** para resolver sistemas de equações lineares utilizando Python.
 
-Por meio de Python, foram realizadas operações elementares sobre as linhas da matriz aumentada, transformando o sistema em uma matriz triangular superior. Em seguida, foi aplicada a substituição retroativa para determinar os valores das incógnitas.
+A atividade envolve operações elementares nas linhas da matriz aumentada, transformação em matriz triangular superior e substituição retroativa. Também foi desenvolvida uma animação em GIF para demonstrar visualmente as etapas do método.
 
-Além da resolução numérica, foi desenvolvida uma animação em formato GIF para representar visualmente, passo a passo, as transformações realizadas durante o processo de eliminação e a obtenção da solução final.
+## 🎯 Objetivos
 
----
+- 🧮 Compreender o método da Eliminação de Gauss;
+- 📐 Representar sistemas por matrizes aumentadas;
+- 🔁 Aplicar operações elementares nas linhas;
+- 📊 Obter uma matriz triangular superior;
+- 🔢 Resolver o sistema por substituição retroativa;
+- 💻 Implementar o método em Python;
+- 🎞️ Visualizar as etapas por meio de uma animação.
 
-## 🎯 Objetivos da atividade
+## ⚙️ Etapas desenvolvidas
 
-* 🧮 Compreender o funcionamento do método da Eliminação de Gauss;
-* 📐 Representar sistemas de equações lineares por meio de matrizes aumentadas;
-* 🔁 Aplicar operações elementares nas linhas de uma matriz;
-* 📊 Transformar a matriz em uma estrutura triangular superior;
-* 🔢 Utilizar a substituição retroativa para encontrar as incógnitas;
-* 💻 Implementar o método utilizando Python;
-* 🎞️ Desenvolver uma animação para visualizar as etapas do processo;
-* 🎯 Compreender como o método permite obter a solução de um sistema linear.
-
----
-
-## 📚 Etapas da atividade
-
-A implementação foi organizada nas seguintes etapas:
-
-* **Parte 1 — Preparação do sistema:** representação do sistema linear por meio da matriz aumentada;
-* **Parte 2 — Eliminação de Gauss:** aplicação das operações elementares para transformar a matriz em uma matriz triangular superior;
-* **Parte 3 — Substituição retroativa:** cálculo das incógnitas a partir da última linha da matriz;
-* **Parte 4 — Animação:** geração de um GIF demonstrando as transformações da matriz e a solução final.
-
----
-
-## 📓 Atividade no Google Colab
-
-O desenvolvimento completo da atividade, incluindo a implementação em Python, os cálculos e a animação do método, está disponível no notebook:
-
-🔗 **[Abrir Atividade — Eliminação de Gauss no Google Colab](https://colab.research.google.com/drive/11vV-5UhEReFONBR-EIHWV-wBzGdasoru?usp=sharing#scrollTo=PCyAJbskqA9i)**
-
----
+| Etapa | Descrição |
+|---|---|
+| 01 — Preparação | Representação do sistema na matriz aumentada. |
+| 02 — Eliminação | Operações nas linhas para obter a matriz triangular superior. |
+| 03 — Substituição | Cálculo das incógnitas por substituição retroativa. |
+| 04 — Animação | Geração de GIF com as transformações e a solução final. |
 
 ## 🛠️ Ferramentas utilizadas
 
-* 🐍 **Python** — implementação do método e realização dos cálculos;
-* 📓 **Google Colab** — desenvolvimento e execução do código;
-* 🎞️ **GIF** — representação visual das etapas da Eliminação de Gauss.
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=python" height="50"/>
 
-## 📂 Arquivos da atividade
+<br/><br/>
 
-* 📄 **README.md** — informações e organização da atividade;
-* 📓 **Notebook Google Colab** — implementação, cálculos e geração da animação;
-* 🎞️ **eliminacao_gauss.gif** — animação das etapas do método da Eliminação de Gauss.
+<img src="https://img.shields.io/badge/Python-Implementação-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Colab-Execução-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/GIF-Animação-B45309?style=flat-square"/>
+
+</div>
+
+## 📂 Acesso à atividade
+
+<div align="center">
+
+[![ABRIR ATIVIDADE NO GOOGLE COLAB](https://img.shields.io/badge/📓_ABRIR_ATIVIDADE_NO_GOOGLE_COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/11vV-5UhEReFONBR-EIHWV-wBzGdasoru?usp=sharing#scrollTo=PCyAJbskqA9i)
+
+</div>
+
+### 📁 Arquivos
+
+- 📄 `README.md` — documentação da atividade;
+- 📓 Notebook Google Colab — código e cálculos;
+- 🎞️ `eliminacao_gauss.gif` — animação do método.
 
 ---
 
 <div align="center">
 
-### 📐 Cálculo Numérico
+### 🧡 Matemática, programação e aprendizado contínuo.
 
 **Atividade — Eliminação de Gauss**
 
-<br>
+[![VOLTAR À SEÇÃO DE ATIVIDADES](https://img.shields.io/badge/⬅️_VOLTAR_À_SEÇÃO_DE_ATIVIDADES-92400E?style=for-the-badge&logo=github&logoColor=white)](../README.md)
 
-🔗 **[⬅️ Voltar à seção de atividades](../README.md)**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE68A,50:F59E0B,100:422006&height=120&section=footer" width="100%"/>
 
 </div>
