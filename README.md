@@ -78,8 +78,6 @@ Este repositório funciona como um espaço de documentação e acompanhamento da
 
 </div>
 
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
-
 ---
 
 <a id="objetivos"></a>
@@ -110,8 +108,6 @@ Este repositório funciona como um espaço de documentação e acompanhamento da
 </td>
 </tr>
 </table>
-
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
 
 ---
 
@@ -144,9 +140,7 @@ flowchart TD
     style F fill:#0A192F,stroke:#1D4ED8,color:#64FFDA
 ```
 
-> 🛰️ O roadmap é uma representação visual dos principais temas da disciplina. **Não é um menu de acesso às aulas e não precisa ser clicado:** o diagrama serve para mostrar a conexão entre os conteúdos.
-
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
+> 🛰️ O roadmap é uma representação visual dos principais temas da disciplina, não necessariamente a ordem exata em que todos os conteúdos serão desenvolvidos.
 
 ---
 
@@ -182,8 +176,6 @@ As aulas estão organizadas em materiais individuais, com conteúdos, objetivos,
 | 🧭 | Percurso de aprendizagem |
 | 🗃️ | Arquivos e materiais |
 
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
-
 ---
 
 <a id="atividades"></a>
@@ -201,8 +193,6 @@ As atividades podem incluir enunciados, resoluções, códigos, imagens, relató
 </div>
 
 > 💡 Novas aulas, exercícios e atividades serão adicionados conforme o desenvolvimento da disciplina.
-
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
 
 ---
 
@@ -232,8 +222,6 @@ As ferramentas utilizadas no desenvolvimento das atividades, na implementação 
 | 📊 Matplotlib | Construção de gráficos e visualização |
 | 🐙 GitHub | Versionamento e organização dos materiais |
 
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
-
 ---
 
 <a id="organizacao"></a>
@@ -247,6 +235,7 @@ Os materiais estão distribuídos em pastas individuais, de acordo com as aulas 
 │
 ├── 📄 README.md
 ├── 🎞️ gif_cn.gif
+├── 🎞️ cn.gif
 │
 ├── 📁 Aula-01/
 ├── 📁 Aula-02/
@@ -262,8 +251,6 @@ Os materiais estão distribuídos em pastas individuais, de acordo com as aulas 
 └── 📁 Atividades_Praticas/
 ```
 
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
-
 ---
 
 <a id="matematica"></a>
@@ -276,9 +263,9 @@ A matemática é a base dos métodos numéricos. Algumas das principais express�
 
 Aproximação de raízes por meio da reta tangente:
 
-```math
+$$
 x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}
-```
+$$
 
 *Uma nova aproximação é construída a partir da reta tangente à função.*
 
@@ -288,9 +275,13 @@ x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}
 
 Aproximação numérica de integrais definidas:
 
-```math
-\int_a^b f(x)\,dx \approx \frac{h}{2}\left[f(x_0)+2\sum_{i=1}^{n-1}f(x_i)+f(x_n)\right]
-```
+$$
+\int_a^b f(x)\,dx \approx
+\frac{h}{2}
+\left[
+f(x_0)+2\sum_{i=1}^{n-1}f(x_i)+f(x_n)
+\right]
+$$
 
 *Transformando áreas sob curvas em somas aproximadas.*
 
@@ -302,19 +293,17 @@ Medidas utilizadas para avaliar a precisão de uma aproximação:
 
 **Erro absoluto:**
 
-```math
+$$
 E_{\text{abs}}=|x-\tilde{x}|
-```
+$$
 
 **Erro relativo:**
 
-```math
+$$
 E_{\text{rel}}=\frac{|x-\tilde{x}|}{|x|}
-```
+$$
 
 *Compreender a precisão e os erros também faz parte da solução.*
-
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
 
 ---
 
@@ -322,27 +311,28 @@ E_{\text{rel}}=\frac{|x-\tilde{x}|}{|x|}
 
 ## 📡 Atividade no GitHub
 
-O histórico de contribuições permite acompanhar a evolução do trabalho e a frequência de atualizações realizadas no GitHub.
+Acompanhe a evolução das contribuições, a frequência de atividade e os registros de desenvolvimento ao longo do tempo.
 
 <div align="center">
 
-### 📈 Histórico de contribuições
+### 📊 Estatísticas do GitHub
 
-[![Calendário de contribuições de Victoria Barbosa](https://ghchart.rshah.org/64FFDA/VictoriaBarbosa26)](https://github.com/VictoriaBarbosa26)
+<img src="https://github-readme-stats.vercel.app/api?username=VictoriaBarbosa26&amp;show_icons=true&amp;hide_border=true&amp;bg_color=020C1B&amp;title_color=64FFDA&amp;text_color=CCD6F6&amp;icon_color=1D4ED8&amp;rank_icon=github" width="49%" alt="Estatísticas do GitHub"/>
+
+<img src="https://streak-stats.demolab.com?user=VictoriaBarbosa26&amp;theme=transparent&amp;hide_border=true&amp;background=020C1B&amp;ring=64FFDA&amp;fire=1D4ED8&amp;currStreakLabel=64FFDA&amp;sideLabels=CCD6F6&amp;dates=8892B0" width="49%" alt="Sequência de contribuições"/>
+
+<br/><br/>
+
+
+
 
 <br/>
 
-[![Histórico de commits](https://img.shields.io/badge/GITHUB-VER%20HIST%C3%93RICO%20DE%20COMMITS-1D4ED8?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/VictoriaBarbosa26/calculo-numerico/commits/main/)
-
-[![Perfil GitHub](https://img.shields.io/badge/PERFIL-VER%20CONTRIBUI%C3%87%C3%95ES-0A192F?style=for-the-badge&amp;logo=github&amp;logoColor=64FFDA)](https://github.com/VictoriaBarbosa26)
-
-[![Repositório](https://img.shields.io/badge/REPOSIT%C3%93RIO-ACESSAR%20PROJETO-1D4ED8?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/VictoriaBarbosa26/calculo-numerico)
+[![Perfil GitHub](https://img.shields.io/badge/MEU%20PERFIL-GITHUB-0A192F?style=for-the-badge&amp;logo=github&amp;logoColor=64FFDA)](https://github.com/VictoriaBarbosa26)
 
 </div>
 
-<sub>O calendário representa as contribuições públicas do perfil no GitHub. Para consultar exclusivamente os commits deste projeto, utilize o histórico oficial do repositório.</sub>
-
-<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
+<sub>Os cartões e gráficos são gerados por serviços externos e podem levar algum tempo para atualizar ou ficar temporariamente indisponíveis.</sub>
 
 ---
 
@@ -352,9 +342,9 @@ O histórico de contribuições permite acompanhar a evolução do trabalho e a 
 
 <div align="center">
 
-```math
+$$
 \lim_{n\to\infty}\text{Aprendizado}=\text{Evolução}
-```
+$$
 
 Cada algoritmo implementado representa mais do que um resultado: representa a conexão entre o raciocínio matemático e a solução computacional.
 
@@ -366,9 +356,15 @@ Cada algoritmo implementado representa mais do que um resultado: representa a co
 
 ---
 
+---
+
 <div align="center">
 
-### 📐 CÁLCULO NUMÉRICO
+### 🎞️ CÁLCULO NUMÉRICO
+
+<img src="./cn.gif" width="520" alt="Animação de Cálculo Numérico"/>
+
+<br/><br/>
 
 **Victoria Barbosa — Turma NB**
 
@@ -382,12 +378,12 @@ Universidade Federal de São Paulo — UNIFESP
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-VictoriaBarbosa26-0A192F?style=for-the-badge&amp;logo=github&amp;logoColor=64FFDA)](https://github.com/VictoriaBarbosa26)
+[![GitHub](https://img.shields.io/badge/GitHub-VictoriaBarbosa26-0A192F?style=for-the-badge&logo=github&logoColor=64FFDA)](https://github.com/VictoriaBarbosa26)
 
 <br/>
 
 <a href="https://github.com/VictoriaBarbosa26/calculo-numerico">
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:020C1B,50:0A192F,100:1D4ED8&amp;height=120&amp;section=footer" width="100%" alt="Rodapé"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020C1B,50:0A192F,100:1D4ED8&height=120&section=footer" width="100%" alt="Rodapé"/>
 </a>
 
 </div>
