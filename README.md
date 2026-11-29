@@ -1,75 +1,67 @@
-
-<div align="center">
+ <div align="center">
+<a id="topo"></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:020C1B,50:0A192F,100:1D4ED8&amp;height=260&amp;section=header&amp;text=C%C3%A1lculo%20Num%C3%A9rico&amp;fontSize=60&amp;fontColor=64FFDA&amp;animation=twinkling&amp;fontAlignY=36&amp;desc=onde%20a%20matem%C3%A1tica%20encontra%20o%20c%C3%B3digo&amp;descSize=20&amp;descColor=CCD6F6&amp;descAlignY=58" width="100%"/>
 
-<a href="https://github.com/VictoriaBarbosa26/calculo-numerico">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=64FFDA&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=M%C3%A9todos+Num%C3%A9ricos+%7C+Python+%7C+Matem%C3%A1tica;Representa%C3%A7%C3%A3o+num%C3%A9rica+e+an%C3%A1lise+de+erros;Algoritmos%2C+aproxima%C3%A7%C3%B5es+e+converg%C3%AAncia;Aprendendo%2C+implementando+e+evoluindo." alt="Animação de apresentação"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=64FFDA&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=x%5F%7Bn%2B1%7D+%3D+x%5Fn+-+f(x%5Fn)+%2F+f%27(x%5Fn);Bisse%C3%A7%C3%A3o+%C2%B7+Gauss+%C2%B7+Interpola%C3%A7%C3%A3o+%C2%B7+Integra%C3%A7%C3%A3o;Erros%2C+aproxima%C3%A7%C3%B5es+e+converg%C3%AAncia;Python+%2B+Google+Colab+%2B+muita+curiosidade" alt="Animação de conceitos de Cálculo Numérico"/>
+<br/>
 
-</a>
+<img src="https://img.shields.io/badge/UNIFESP-Bacharelado%20em%20Ci%C3%AAncia%20e%20Tecnologia-0A192F?style=for-the-badge&amp;logo=academia&amp;logoColor=64FFDA"/>
+<img src="https://img.shields.io/badge/TURMA-NB-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DISCIPLINA-C%C3%A1lculo%20Num%C3%A9rico-0A192F?style=for-the-badge"/>
 
-<br><br>
+<br/><br/>
 
-<img src="./gif_cn.gif" width="600px" alt="Animação de Cálculo Numérico"/>
+<img src="./gif_cn.gif" width="600" alt="Animação de Cálculo Numérico"/>
 
-<br><br>
+<br/>
 
-<img src="https://img.shields.io/badge/UNIFESP-Bacharelado%20em%20Ci%C3%AAncia%20e%20Tecnologia-0A192F?style=for-the-badge&amp;labelColor=020C1B&amp;color=1D4ED8"/>
-<img src="https://img.shields.io/badge/TURMA-NB-0A192F?style=for-the-badge&amp;labelColor=020C1B&amp;color=64FFDA"/>
-
-<br><br>
-
-<a href="https://www.python.org/">
-<img src="https://img.shields.io/badge/Python-0A192F?style=for-the-badge&amp;logo=python&amp;logoColor=64FFDA"/>
-</a>
-<a href="https://numpy.org/">
-<img src="https://img.shields.io/badge/NumPy-0A192F?style=for-the-badge&amp;logo=numpy&amp;logoColor=64FFDA"/>
-</a>
-<a href="https://matplotlib.org/">
-<img src="https://img.shields.io/badge/Matplotlib-0A192F?style=for-the-badge&amp;logo=python&amp;logoColor=64FFDA"/>
-</a>
-<a href="https://colab.research.google.com/">
-<img src="https://img.shields.io/badge/Google%20Colab-0A192F?style=for-the-badge&amp;logo=googlecolab&amp;logoColor=F9AB00"/>
-</a>
-<a href="https://github.com/VictoriaBarbosa26/calculo-numerico">
-<img src="https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF"/>
-</a>
-
-<br>
-
-### 👩‍🎓 **Victoria Barbosa**
+**VICTORIA BARBOSA**
 
 Bacharelado em Ciência e Tecnologia — UNIFESP
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:020C1B,100:1D4ED8&amp;height=2&amp;section=header" width="60%"/>
-
-</div>
-
-<br>
-
-## 🧭 Navegação rápida
-
-<div align="center">
-
-| 🌌 [Sobre](#-sobre-a-disciplina) | 🎯 [Objetivos](#-objetivos) | 🗺️ [Roadmap](#️-roadmap-da-disciplina) |
-|:---:|:---:|:---:|
-| 📘 [Aulas](#-aulas) | 📝 [Atividades](#-atividades-práticas) | 🛠️ [Stack](#️-stack) |
-| 📂 [Organização](#-organização-do-repositório) | 📡 [GitHub](#-atividade-no-github) | ∑ [Matemática](#-o-coração-da-disciplina) |
 
 </div>
 
 ---
 
+<div align="center">
+
+### 🧭 NAVEGAÇÃO RÁPIDA
+
+<table align="center">
+<tr>
+<td align="center"><kbd><a href="#sobre-a-disciplina">🌌 Sobre</a></kbd></td>
+<td align="center"><kbd><a href="#objetivos">🎯 Objetivos</a></kbd></td>
+<td align="center"><kbd><a href="#roadmap">🗺️ Roadmap</a></kbd></td>
+</tr>
+<tr>
+<td align="center"><kbd><a href="#aulas">📘 Aulas</a></kbd></td>
+<td align="center"><kbd><a href="#atividades">📝 Atividades</a></kbd></td>
+<td align="center"><kbd><a href="#tecnologias">🛠️ Tecnologias</a></kbd></td>
+</tr>
+<tr>
+<td align="center"><kbd><a href="#organizacao">📂 Organização</a></kbd></td>
+<td align="center"><kbd><a href="#matematica">∑ Matemática</a></kbd></td>
+<td align="center"><kbd><a href="#github">📡 GitHub</a></kbd></td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<a id="sobre-a-disciplina"></a>
+
 ## 🌌 Sobre a disciplina
 
-> *"Nem todo problema tem solução exata. Mas quase todo problema tem uma boa aproximação — e saber o quão boa ela é também faz parte da solução."*
+> "Nem todo problema tem solução exata. Mas quase todo problema tem uma boa aproximação — e saber o quão boa ela é também faz parte da solução."
 
-**Cálculo Numérico** é a área da matemática que estuda métodos computacionais para resolver problemas que, muitas vezes, não possuem soluções exatas simples ou viáveis de obter analiticamente.
+Cálculo Numérico é a área da matemática que estuda métodos computacionais para resolver problemas que, muitas vezes, não possuem soluções exatas simples ou viáveis de obter analiticamente.
 
 Ao longo da disciplina, são explorados métodos para encontrar raízes de funções, resolver sistemas de equações lineares, aproximar valores, calcular integrais e analisar diferentes tipos de problemas matemáticos.
 
-Aqui, cada conceito pode se transformar em **código Python**, cada algoritmo em um experimento e cada resultado em uma oportunidade de compreender melhor a matemática.
+Aqui, cada conceito pode se transformar em código Python, cada algoritmo em um experimento e cada resultado em uma oportunidade de compreender melhor a matemática.
 
 Este repositório funciona como um espaço de documentação e acompanhamento da minha trajetória na disciplina, reunindo:
 
@@ -82,11 +74,15 @@ Este repositório funciona como um espaço de documentação e acompanhamento da
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:020C1B,50:0A192F,100:64FFDA&amp;height=2&amp;width=75%"/>
-
 **MATEMÁTICA → ALGORITMOS → EXPERIMENTOS → RESULTADOS**
 
 </div>
+
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
+
+---
+
+<a id="objetivos"></a>
 
 ## 🎯 Objetivos
 
@@ -96,50 +92,49 @@ Este repositório funciona como um espaço de documentação e acompanhamento da
 
 ### 📚 Organização acadêmica
 
-- **Organizar** aulas e atividades;
-- **Documentar** os conteúdos estudados;
-- **Registrar** relatórios e materiais;
-- **Construir** um histórico de aprendizado.
+- Organizar aulas e atividades;
+- Documentar os conteúdos estudados;
+- Registrar relatórios e materiais;
+- Construir um histórico de aprendizado.
 
 </td>
 <td width="50%" valign="top">
 
 ### 💻 Aplicação computacional
 
-- **Implementar** métodos em Python;
-- **Automatizar** cálculos numéricos;
-- **Analisar** aproximações e erros;
-- **Visualizar** resultados e convergência.
+- Implementar métodos em Python;
+- Automatizar cálculos numéricos;
+- Analisar aproximações e erros;
+- Visualizar resultados e convergência.
 
 </td>
 </tr>
 </table>
 
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
+
 ---
+
+<a id="roadmap"></a>
 
 ## 🗺️ Roadmap da disciplina
 
 Uma visão geral dos principais campos de estudo do Cálculo Numérico, conectando os fundamentos matemáticos aos métodos computacionais.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{
-  'primaryColor':'#0A192F',
-  'primaryTextColor':'#64FFDA',
-  'primaryBorderColor':'#1D4ED8',
-  'lineColor':'#64FFDA',
-  'secondaryColor':'#112240',
-  'tertiaryColor':'#020C1B',
-  'fontFamily':'monospace'
-}}}%%
 flowchart TD
-    A["🔢 Representação numérica<br/>e análise de erros"]
-    B["🎯 Zeros de funções<br/>e métodos iterativos"]
-    C["🧩 Sistemas de<br/>equações lineares"]
-    D["📈 Interpolação<br/>e aproximação"]
-    E["∫ Integração<br/>numérica"]
-    F["🚀 Equações diferenciais<br/>e aplicações"]
+    A["🔢 Representação numérica e análise de erros"]
+    B["🎯 Zeros de funções e métodos iterativos"]
+    C["🧩 Sistemas de equações lineares"]
+    D["📈 Interpolação e aproximação"]
+    E["∫ Integração numérica"]
+    F["🚀 Equações diferenciais e aplicações"]
 
-    A --> B --> C --> D --> E --> F
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
 
     style A fill:#0A192F,stroke:#1D4ED8,color:#64FFDA
     style B fill:#0A192F,stroke:#1D4ED8,color:#64FFDA
@@ -149,42 +144,32 @@ flowchart TD
     style F fill:#0A192F,stroke:#1D4ED8,color:#64FFDA
 ```
 
-> 🛰️ *O roadmap apresenta uma visão geral dos temas da disciplina, não necessariamente a ordem exata em que todos os conteúdos serão desenvolvidos.*
+> 🛰️ O roadmap é uma representação visual dos principais temas da disciplina. **Não é um menu de acesso às aulas e não precisa ser clicado:** o diagrama serve para mostrar a conexão entre os conteúdos.
+
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
 
 ---
 
+<a id="aulas"></a>
+
 ## 📘 Aulas
 
-Cada aula possui sua própria pasta e página de apresentação, com conteúdos, objetivos, explicações, atividades, códigos e relatórios.
+As aulas estão organizadas em materiais individuais, com conteúdos, objetivos, explicações, atividades, códigos e relatórios.
 
-<div align="center">
+| AULA | CONTEÚDO |
+|:---:|---|
+| **01** | Apresentação da disciplina |
+| **02** | Introdução ao Cálculo Numérico e Erros |
+| **03** | Continuidade da Aula 02 |
+| **04** | Bases numéricas e representação computacional |
+| **05 e 07** | Iteração de Ponto Fixo e Método Babilônico |
+| **08** | Método de Newton e Método das Secantes |
+| **Cholesky** | Decomposição de Cholesky |
+| **09** | Sistemas Lineares e Decomposição LU |
+| **SOR** | Método da Sobre-Relaxação Sucessiva |
+| **TVI** | Teorema do Valor Intermediário, Bolzano e Bisseção |
 
-<img src="https://img.shields.io/badge/EXPLORE-OS%20CONTE%C3%9ADOS-0A192F?style=for-the-badge&amp;logo=github&amp;logoColor=64FFDA"/>
-
-<br><br>
-
-<a href="https://github.com/VictoriaBarbosa26/calculo-numerico">
-<img src="https://img.shields.io/badge/📘%20EXPLORAR-AULAS%20DO%20REPOSIT%C3%93RIO-1D4ED8?style=for-the-badge"/>
-</a>
-
-</div>
-
-<details>
-<summary><strong>📂 Visualizar estrutura das aulas</strong></summary>
-
-<br>
-
-| Pasta | Conteúdo |
-|:---|:---|
-| 📁 `Aula-01/` | Materiais e conteúdos da primeira aula |
-| 📁 `Aula-02/` | Materiais e conteúdos da segunda aula |
-| 📁 `Aula-03/` | Materiais e conteúdos da terceira aula |
-| 📁 `Aula-04/` | Materiais e conteúdos da quarta aula |
-| 📁 `...` | Demais aulas da disciplina |
-
-</details>
-
-### 📖 O que cada aula reúne?
+### 📖 Estrutura dos materiais
 
 | Seção | Material |
 |:---:|---|
@@ -197,7 +182,11 @@ Cada aula possui sua própria pasta e página de apresentação, com conteúdos,
 | 🧭 | Percurso de aprendizagem |
 | 🗃️ | Arquivos e materiais |
 
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
+
 ---
+
+<a id="atividades"></a>
 
 ## 📝 Atividades práticas
 
@@ -207,49 +196,47 @@ As atividades podem incluir enunciados, resoluções, códigos, imagens, relató
 
 <div align="center">
 
-<a href="./Atividades_Praticas/">
-<img src="https://img.shields.io/badge/🧪%20ACESSAR-ATIVIDADES%20PR%C3%81TICAS-0A192F?style=for-the-badge&amp;labelColor=020C1B&amp;color=64FFDA"/>
-</a>
+[![Atividades Práticas](https://img.shields.io/badge/ACESSAR-ATIVIDADES%20PR%C3%81TICAS-1D4ED8?style=for-the-badge&amp;logo=github&amp;logoColor=white)](./Atividades_Praticas/)
 
 </div>
 
-> 💡 **Novas aulas, exercícios e atividades serão adicionados conforme o desenvolvimento da disciplina.**
+> 💡 Novas aulas, exercícios e atividades serão adicionados conforme o desenvolvimento da disciplina.
+
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
 
 ---
 
-## 🛠️ Stack
+<a id="tecnologias"></a>
+
+## 🛠️ Tecnologias
 
 As ferramentas utilizadas no desenvolvimento das atividades, na implementação dos métodos e na organização dos materiais.
 
 <div align="center">
 
-<a href="https://www.python.org/">
-<img src="https://skillicons.dev/icons?i=python" width="55" alt="Python"/>
-</a>
-<a href="https://colab.research.google.com/">
-<img src="https://skillicons.dev/icons?i=googlecolab" width="55" alt="Google Colab"/>
-</a>
-<a href="https://numpy.org/">
-<img src="https://skillicons.dev/icons?i=numpy" width="55" alt="NumPy"/>
-</a>
-<a href="https://matplotlib.org/">
-<img src="https://skillicons.dev/icons?i=matplotlib" width="55" alt="Matplotlib"/>
-</a>
-<a href="https://github.com/">
-<img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub"/>
-</a>
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&amp;theme=dark" alt="Tecnologias utilizadas"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&amp;logo=googlecolab&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&amp;logo=python&amp;logoColor=white"/>
 
 </div>
 
 | Ferramenta | Utilização |
 |---|---|
-| 🐍 **Python** | Desenvolvimento dos códigos e métodos numéricos |
-| 📓 **Google Colab** | Criação e execução dos notebooks |
-| 🔢 **NumPy** | Operações e cálculos numéricos |
-| 📊 **Matplotlib** | Construção de gráficos e visualização |
-| 🐙 **GitHub** | Versionamento e organização dos materiais |
+| 🐍 Python | Desenvolvimento dos códigos e métodos numéricos |
+| 📓 Google Colab | Criação e execução dos notebooks |
+| 🔢 NumPy | Operações e cálculos numéricos |
+| 📊 Matplotlib | Construção de gráficos e visualização |
+| 🐙 GitHub | Versionamento e organização dos materiais |
+
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
 
 ---
+
+<a id="organizacao"></a>
 
 ## 📂 Organização do repositório
 
@@ -265,106 +252,115 @@ Os materiais estão distribuídos em pastas individuais, de acordo com as aulas 
 ├── 📁 Aula-02/
 ├── 📁 Aula-03/
 ├── 📁 Aula-04/
-├── 📁 ...
+├── 📁 Aula-05-07/
+├── 📁 Aula-08/
+├── 📁 Aula-Cholesky/
+├── 📁 Aula-GAUSS/
+├── 📁 Aula-SOR/
+├── 📁 Aula-TVI-Bolzano/
 │
 └── 📁 Atividades_Praticas/
-    ├── 📁 Atividade-01/
-    ├── 📁 Atividade-02/
-    └── 📁 ...
 ```
 
-<sub>Estrutura ilustrativa, sujeita a atualizações conforme novos materiais forem adicionados.</sub>
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
 
 ---
 
-## ∑ O coração da disciplina
+<a id="matematica"></a>
 
-Mais do que conhecer os métodos, é importante compreender as ideias matemáticas que estão por trás de cada algoritmo.
+## ∑ Matemática por trás dos métodos
 
-<div align="center">
+A matemática é a base dos métodos numéricos. Algumas das principais expressões utilizadas ao longo da disciplina são:
 
-### 🎯 Newton-Raphson
+### 📈 Método de Newton-Raphson
 
-Aproximação de raízes de funções:
+Aproximação de raízes por meio da reta tangente:
 
-\[
+```math
 x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}
-\]
+```
 
-<sub>Uma aproximação construída a partir da reta tangente.</sub>
+*Uma nova aproximação é construída a partir da reta tangente à função.*
 
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:020C1B,100:1D4ED8&amp;height=2&amp;width=50%"/>
+---
 
 ### 📐 Regra dos Trapézios
 
-Aproximação numérica de integrais:
+Aproximação numérica de integrais definidas:
 
-\[
-\int_a^b f(x)\,dx
-\approx
-\frac{h}{2}
-\left[
-f(x_0)+2\sum_{i=1}^{n-1}f(x_i)+f(x_n)
-\right]
-\]
+```math
+\int_a^b f(x)\,dx \approx \frac{h}{2}\left[f(x_0)+2\sum_{i=1}^{n-1}f(x_i)+f(x_n)\right]
+```
 
-<sub>Transformando áreas em somas aproximadas.</sub>
+*Transformando áreas sob curvas em somas aproximadas.*
 
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:020C1B,100:1D4ED8&amp;height=2&amp;width=50%"/>
+---
 
 ### 📊 Análise de erros
 
-Erro absoluto e erro relativo:
+Medidas utilizadas para avaliar a precisão de uma aproximação:
 
-\[
-E_{abs}=|x-\tilde{x}|
-\qquad
-E_{rel}=\frac{|x-\tilde{x}|}{|x|}
-\]
+**Erro absoluto:**
 
-<sub>Porque compreender a precisão também faz parte da solução.</sub>
+```math
+E_{\text{abs}}=|x-\tilde{x}|
+```
 
-</div>
+**Erro relativo:**
+
+```math
+E_{\text{rel}}=\frac{|x-\tilde{x}|}{|x|}
+```
+
+*Compreender a precisão e os erros também faz parte da solução.*
+
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
 
 ---
+
+<a id="github"></a>
 
 ## 📡 Atividade no GitHub
 
-Este repositório também registra a evolução do trabalho por meio das contribuições realizadas no GitHub.
+O histórico de contribuições permite acompanhar a evolução do trabalho e a frequência de atualizações realizadas no GitHub.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=VictoriaBarbosa26&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0A192F&amp;title_color=64FFDA&amp;text_color=CCD6F6&amp;icon_color=1D4ED8&amp;ring_color=64FFDA" height="165" alt="Estatísticas do GitHub"/>
+### 📈 Histórico de contribuições
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=VictoriaBarbosa26&amp;hide_border=true&amp;background=0A192F&amp;stroke=1D4ED8&amp;ring=64FFDA&amp;fire=64FFDA&amp;currStreakLabel=64FFDA&amp;sideLabels=CCD6F6&amp;currStreakNum=CCD6F6&amp;sideNums=CCD6F6&amp;dates=8892B0" height="165" alt="Sequência de contribuições"/>
+[![Calendário de contribuições de Victoria Barbosa](https://ghchart.rshah.org/64FFDA/VictoriaBarbosa26)](https://github.com/VictoriaBarbosa26)
 
-<br><br>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VictoriaBarbosa26&amp;bg_color=0A192F&amp;color=64FFDA&amp;line=1D4ED8&amp;point=64FFDA&amp;area=true&amp;hide_border=true" width="95%" alt="Gráfico de atividade no GitHub"/>
+[![Histórico de commits](https://img.shields.io/badge/GITHUB-VER%20HIST%C3%93RICO%20DE%20COMMITS-1D4ED8?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/VictoriaBarbosa26/calculo-numerico/commits/main/)
 
-<br>
+[![Perfil GitHub](https://img.shields.io/badge/PERFIL-VER%20CONTRIBUI%C3%87%C3%95ES-0A192F?style=for-the-badge&amp;logo=github&amp;logoColor=64FFDA)](https://github.com/VictoriaBarbosa26)
 
-<sub>Estatísticas e gráficos carregados dinamicamente por serviços externos.</sub>
+[![Repositório](https://img.shields.io/badge/REPOSIT%C3%93RIO-ACESSAR%20PROJETO-1D4ED8?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/VictoriaBarbosa26/calculo-numerico)
 
 </div>
 
+<sub>O calendário representa as contribuições públicas do perfil no GitHub. Para consultar exclusivamente os commits deste projeto, utilize o histórico oficial do repositório.</sub>
+
+<p align="right"><a href="#topo">⬆️ Voltar ao início</a></p>
+
 ---
+
+<a id="alem-dos-numeros"></a>
 
 ## ✨ Além dos números
 
 <div align="center">
 
-### \( \displaystyle \lim_{n\to\infty} \text{Aprendizado} = \text{Evolução} \)
+```math
+\lim_{n\to\infty}\text{Aprendizado}=\text{Evolução}
+```
 
-*Cada algoritmo implementado representa mais do que um resultado: representa a conexão entre o raciocínio matemático e a solução computacional.*
+Cada algoritmo implementado representa mais do que um resultado: representa a conexão entre o raciocínio matemático e a solução computacional.
 
-<br>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=17&amp;duration=3000&amp;pause=1000&amp;color=64FFDA&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=THINK+MATHEMATICALLY.;CODE+NUMERICALLY.;ANALYZE+EVERY+RESULT.;LEARN+CONTINUOUSLY." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=17&amp;duration=3500&amp;pause=1200&amp;color=64FFDA&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Transformando+matem%C3%A1tica+em+algoritmos.;Transformando+algoritmos+em+solu%C3%A7%C3%B5es.;Um+passo+de+cada+vez." alt="Mensagem final animada"/>
 
 </div>
 
@@ -372,29 +368,26 @@ Este repositório também registra a evolução do trabalho por meio das contrib
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:020C1B,50:0A192F,100:1D4ED8&amp;height=2&amp;width=100%"/>
-
-<br>
-
-### 📐 Cálculo Numérico
+### 📐 CÁLCULO NUMÉRICO
 
 **Victoria Barbosa — Turma NB**
 
-Bacharelado em Ciência e Tecnologia  
-**Universidade Federal de São Paulo — UNIFESP**
+Bacharelado em Ciência e Tecnologia
 
-<br>
+Universidade Federal de São Paulo — UNIFESP
 
-<sub>*Repositório acadêmico desenvolvido para acompanhamento, documentação e aplicação prática dos conteúdos da disciplina.*</sub>
+<br/>
 
-<br><br>
+<sub>Repositório acadêmico desenvolvido para acompanhamento, documentação e aplicação prática dos conteúdos da disciplina.</sub>
 
-<a href="https://github.com/VictoriaBarbosa26">
-<img src="https://img.shields.io/badge/CONHE%C3%87A%20MEU%20GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-VictoriaBarbosa26-0A192F?style=for-the-badge&amp;logo=github&amp;logoColor=64FFDA)](https://github.com/VictoriaBarbosa26)
+
+<br/>
+
+<a href="https://github.com/VictoriaBarbosa26/calculo-numerico">
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:020C1B,50:0A192F,100:1D4ED8&amp;height=120&amp;section=footer" width="100%" alt="Rodapé"/>
 </a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1D4ED8,50:0A192F,100:020C1B&amp;height=140&amp;section=footer&amp;animation=twinkling" width="100%"/>
 
 </div>
