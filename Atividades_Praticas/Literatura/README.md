@@ -91,7 +91,7 @@ O relatório completo reúne a introdução, a apresentação de Reuben Hersh e 
 
 <div align="center">
 
-[![Relatório PDF](https://img.shields.io/badge/ACESSAR-RELAT%C3%93RIO%20PDF-6D28D9?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white)](./Literatura.pdf)
+[![Relatório PDF](https://img.shields.io/badge/ACESSAR-RELAT%C3%93RIO%20PDF-6D28D9?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white)](./literatura.pdf)
 
 <br/>
 
