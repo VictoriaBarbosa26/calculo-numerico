@@ -93,7 +93,7 @@ As questões que exigiam desenvolvimento manual foram organizadas em um document
 
 ### 📄 Material de resolução
 
-[![Abrir PDF](https://img.shields.io/badge/ABRIR_RESOLUÇÕES_MANUSCRITAS-6D28D9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Sistemas-Lineares/Sistemas_Lineares.pdf)
+[![Abrir PDF](https://img.shields.io/badge/ABRIR_RESOLUÇÕES_MANUSCRITAS-6D28D9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Sistemas_Lineares.pdf)
 
 </div>
 
