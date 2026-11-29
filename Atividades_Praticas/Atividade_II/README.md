@@ -1,16 +1,23 @@
+# 📘 Atividade Prática II — Estabilidade Numérica
+
 <div align="center">
 
-# 📘 Atividade Prática II
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:190B3A,35:4C1D95,70:7C3AED,100:DB2777&height=220&section=header&text=Atividade%20Prática%20II&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cálculo%20Numérico%20%7C%20Estabilidade%20e%20Precisão&descSize=15&descAlignY=60" width="100%"/>
 
-### 📐 Cálculo Numérico
+<img src="https://img.shields.io/badge/UNIFESP-Universidade%20Federal-4C1D95?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TURMA-NB-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PYTHON-Programação-9333EA?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE%20COLAB-Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
 
-<img src="./calculo_numerico.gif" width="600px">
-
-<br>
+<br/>
 
 👩‍🎓 **Victoria Barbosa**
-🏫 **Turma: NB**
+
 🎓 **Bacharelado em Ciência e Tecnologia — UNIFESP**
+
+<br/>
+
+<img src="./calculo_numerico.gif" width="600px"/>
 
 </div>
 
@@ -18,71 +25,71 @@
 
 ## 📖 Sobre a atividade
 
-A **Atividade Prática II** foi desenvolvida na disciplina de **Cálculo Numérico**, com o objetivo de analisar a estabilidade de métodos numéricos e os efeitos do passo de tempo, do refinamento da malha e da precisão computacional.
+Análise da **estabilidade de métodos numéricos** por meio da equação de difusão, simulando a evolução da velocidade de um fluido entre duas placas paralelas.
 
-A atividade utiliza a equação de difusão para simular a evolução da velocidade de um fluido entre duas placas paralelas, permitindo observar situações estáveis e instáveis, a ocorrência de **overflow numérico** e a aproximação do perfil de velocidade ao estado estacionário.
+A atividade investiga a influência do passo de tempo, do refinamento da malha e da precisão computacional, observando situações estáveis, instáveis, overflow numérico e a aproximação ao perfil estacionário.
 
----
+## 🎯 Objetivos
 
-## 🎯 Objetivos da atividade
+- 🧮 Calcular o espaçamento da malha e o limite de estabilidade;
+- ⏱️ Analisar a influência do passo de tempo;
+- 📊 Calcular e interpretar o número de estabilidade `r`;
+- 💻 Comparar as precisões `float32` e `float64`;
+- ⚠️ Identificar situações de overflow numérico;
+- 🔬 Investigar os efeitos do refinamento da malha;
+- 📈 Comparar o perfil numérico com o perfil estacionário;
+- 📏 Calcular o erro máximo entre os perfis.
 
-* 🧮 Calcular o espaçamento da malha e o limite de estabilidade;
-* ⏱️ Analisar a influência do passo de tempo na estabilidade da simulação;
-* 📊 Calcular e analisar o número de estabilidade `r`;
-* 💻 Comparar as precisões `float32` e `float64`;
-* ⚠️ Identificar a ocorrência de overflow numérico;
-* 🔬 Analisar os efeitos do refinamento da malha;
-* 📈 Comparar o perfil numérico com o perfil estacionário;
-* 📏 Calcular o erro máximo entre os perfis.
+## ⚙️ Etapas desenvolvidas
 
----
-
-## 📚 Partes da atividade
-
-A atividade foi dividida nas seguintes partes:
-
-* **Parte A — Estabilidade numérica:** cálculo de `Δy`, `Δt_max` e `r` para diferentes passos de tempo;
-* **Parte B — Overflow:** comparação entre `float32` e `float64` em simulações estáveis e instáveis;
-* **Parte C — Interpretação dos resultados:** análise do comportamento da velocidade e da instabilidade numérica;
-* **Parte D — Precisão computacional:** comparação da capacidade de representação dos tipos `float32` e `float64`;
-* **Parte E — Refinamento da malha:** utilização de 41 pontos e análise do novo limite de estabilidade;
-* **Parte F — Perfil estacionário:** comparação entre o perfil numérico e a solução estacionária;
-* **Parte G — Conclusão:** análise dos principais resultados obtidos na atividade.
-
----
-
-## 💻 Atividade no Google Colab
-
-O desenvolvimento completo da atividade, incluindo os códigos, cálculos, tabela, gráficos e respostas, está disponível no notebook:
-
-📓 **[Abrir Atividade Prática II no Google Colab](https://colab.research.google.com/drive/18yWrEJ38cWS3zCPaYS2tOY6JQ5-lDM5T?usp=sharing)**
-
----
+| Parte | Conteúdo |
+|---|---|
+| A | Estabilidade numérica e cálculo de Δy, Δt máximo e r |
+| B | Overflow e comparação entre float32 e float64 |
+| C | Interpretação dos resultados da simulação |
+| D | Análise da precisão computacional |
+| E | Refinamento da malha com 41 pontos |
+| F | Comparação com o perfil estacionário |
+| G | Conclusão dos resultados |
 
 ## 🛠️ Ferramentas utilizadas
 
-* 🐍 **Python** — desenvolvimento dos códigos e cálculos numéricos;
-* 📓 **Google Colab** — execução da atividade;
-* 📊 **NumPy e Matplotlib** — cálculos e geração dos gráficos;
-* 💻 **float32 e float64** — comparação da precisão computacional.
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=python" height="50"/>
 
-## 📂 Arquivos da atividade
+<br/><br/>
 
-* 📄 **README.md** — informações e organização da atividade;
-* 📓 **Atividade_Prática_II.ipynb** — notebook contendo os códigos, cálculos, tabela, gráficos e respostas.
+<img src="https://img.shields.io/badge/NumPy-Cálculos-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-Gráficos-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Google%20Colab-Execução-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/float32%20%7C%20float64-Precisão-7C3AED?style=flat-square"/>
+
+</div>
+
+## 📂 Acesso à atividade
+
+<div align="center">
+
+[![ABRIR ATIVIDADE NO GOOGLE COLAB](https://img.shields.io/badge/📓_ABRIR_ATIVIDADE_NO_GOOGLE_COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/18yWrEJ38cWS3zCPaYS2tOY6JQ5-lDM5T?usp=sharing)
+
+</div>
+
+### 📁 Arquivos
+
+- 📄 `README.md` — documentação da atividade;
+- 📓 `Atividade_Prática_II.ipynb` — códigos, cálculos, tabelas, gráficos e respostas.
 
 ---
 
 <div align="center">
 
-### 📐 Cálculo Numérico
+### 💜 Matemática, programação e precisão numérica.
 
 **Atividade Prática II**
 
-<br>
+[![VOLTAR À SEÇÃO DE ATIVIDADES](https://img.shields.io/badge/⬅️_VOLTAR_À_SEÇÃO_DE_ATIVIDADES-4C1D95?style=for-the-badge&logo=github&logoColor=white)](../README.md)
 
-🔗 **[⬅️ Voltar à seção de atividades](../README.md)**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,50:7C3AED,100:190B3A&height=120&section=footer" width="100%"/>
 
 </div>
