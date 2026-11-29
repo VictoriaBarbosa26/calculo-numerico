@@ -161,7 +161,7 @@ Esse experimento demonstrou como pequenas alterações nos dados podem modificar
 
 <div align="center">
 
-[![ABRIR ATIVIDADE NO GOOGLE COLAB](https://img.shields.io/badge/📓_ABRIR_ATIVIDADE_NO_GOOGLE_COLAB-DB2777?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
+[![ABRIR ATIVIDADE NO GOOGLE COLAB](https://img.shields.io/badge/📓_ABRIR_ATIVIDADE_NO_GOOGLE_COLAB-DB2777?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1vWkOatvuCLL6yJmZzrXje5uQjRutOhps)
 
 </div>
 
