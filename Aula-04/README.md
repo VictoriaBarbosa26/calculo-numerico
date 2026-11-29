@@ -1,22 +1,42 @@
  <div align="center">
 
-# 📘 Aula 04 — Bases numéricas e representação computacional
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F49,35:075985,70:0284C7,100:22D3EE&height=190&section=header&text=AULA%2004&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=BASES%20NUMÉRICAS%20%26%20REPRESENTAÇÃO%20COMPUTACIONAL&descSize=13&descAlignY=65" width="100%" alt="Aula 04 — Bases numéricas e representação computacional"/>
 
-### 📐 Cálculo Numérico
+<br/>
 
-<img src="./aproximacao_binaria_01.gif" width="600px">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=67E8F9&center=true&vCenter=true&width=650&lines=DO+DECIMAL+AO+BINÁRIO;COMO+OS+COMPUTADORES+REPRESENTAM+NÚMEROS;BITS%2C+PRECISÃO+E+ARREDONDAMENTO" alt="Animação da aula"/>
 
-<br>
+<br/><br/>
 
-👩‍🎓 **Victoria Barbosa**  
-🏫 **Turma: NB**  
-🎓 **Bacharelado em Ciência e Tecnologia — UNIFESP**
+<img src="https://img.shields.io/badge/CÁLCULO%20NUMÉRICO-AULA%2004-0E7490?style=for-the-badge&labelColor=082F49"/>
+<img src="https://img.shields.io/badge/UNIFESP-BCT-0284C7?style=for-the-badge&labelColor=082F49"/>
+<img src="https://img.shields.io/badge/TURMA-NB-22D3EE?style=for-the-badge&labelColor=082F49"/>
+
+<br/><br/>
+
+<img src="./aproximacao_binaria_01.gif" width="600px" alt="Aproximação binária"/>
+
+<br/><br/>
+
+**VICTORIA BARBOSA**
+
+*Bacharelado em Ciência e Tecnologia — UNIFESP*
 
 </div>
 
 ---
 
-## 📖 Sobre a aula
+<div align="center">
+
+<kbd>CADERNO DIGITAL</kbd> &nbsp; <kbd>CAPÍTULO 04</kbd> &nbsp; <kbd>REPRESENTAÇÃO COMPUTACIONAL</kbd>
+
+# 💠 Bases numéricas e representação computacional
+
+*Dos sistemas numéricos à forma como os computadores armazenam e processam números.*
+
+</div>
+
+## 01. 📖 Visão geral
 
 A Aula 04 aborda o estudo de **bases numéricas e representação computacional**, explorando como os números são representados e armazenados pelos computadores.
 
@@ -26,108 +46,157 @@ Na segunda parte, foram exploradas as limitações da representação numérica 
 
 Os conceitos foram desenvolvidos por meio de exemplos práticos em **Python e Google Colab**, permitindo observar como as limitações de representação podem influenciar os resultados de cálculos computacionais.
 
----
+## 02. 🎯 Objetivos de aprendizagem
 
-## 🎯 Objetivos da aula
+- 🔢 Compreender os diferentes sistemas de bases numéricas;
+- 🔄 Realizar conversões entre as bases decimal, binária, octal e hexadecimal;
+- 🧮 Aplicar métodos de conversão de números inteiros e fracionários;
+- ➕ Realizar operações aritméticas em diferentes bases;
+- ➖ Compreender as formas de representação de números negativos;
+- 💻 Entender como os computadores representam e armazenam números;
+- 📐 Diferenciar representação de ponto fixo e ponto flutuante;
+- ⚠️ Identificar erros de arredondamento e limitações de precisão;
+- 📊 Analisar a acumulação de pequenos erros numéricos;
+- 🐍 Aplicar os conceitos utilizando Python e Google Colab.
 
-* 🔢 Compreender os diferentes sistemas de bases numéricas;
-* 🔄 Realizar conversões entre as bases decimal, binária, octal e hexadecimal;
-* 🧮 Aplicar métodos de conversão de números inteiros e fracionários;
-* ➕ Realizar operações aritméticas em diferentes bases;
-* ➖ Compreender as formas de representação de números negativos;
-* 💻 Entender como os computadores representam e armazenam números;
-* 📐 Diferenciar representação de ponto fixo e ponto flutuante;
-* ⚠️ Identificar erros de arredondamento e limitações de precisão;
-* 📊 Analisar a acumulação de pequenos erros numéricos;
-* 🐍 Aplicar os conceitos utilizando Python e Google Colab.
+## 03. 🧩 Mapa de conteúdos
 
----
+<details>
+<summary>🔢 <b>Parte I — Sistemas e conversões numéricas</b></summary>
 
-## 📚 Conteúdos estudados
+- Sistemas de bases numéricas;
+- Sistema hexadecimal e suas aplicações;
+- Representação de cores em hexadecimal;
+- Conversão de números inteiros entre diferentes bases;
+- Conversão de números fracionários;
+- Operações aritméticas em outras bases.
 
-Durante a aula, foram trabalhados:
+</details>
 
-* 🔢 **Sistemas de bases numéricas**;
-* 🔠 **Sistema hexadecimal e suas aplicações**;
-* 🎨 **Representação de cores em hexadecimal**;
-* 🔄 **Conversão de números inteiros entre diferentes bases**;
-* 🧮 **Conversão de números fracionários**;
-* ➕ **Operações aritméticas em outras bases**;
-* ➖ **Representação de números negativos**;
-* 🔢 **Sinal e magnitude, complemento de 1 e complemento de 2**;
-* ⚠️ **Overflow e extensão de sinal**;
-* 💾 **Representação de números com quantidade limitada de bits**;
-* 📐 **Representação em ponto fixo**;
-* 📊 **Representação em ponto flutuante**;
-* 🎯 **Épsilon de máquina e precisão numérica**;
-* ⚠️ **Erros de arredondamento e comparação de números reais**;
-* 🔄 **Acumulação de pequenos erros numéricos**;
-* 📈 **Aproximação de números decimais em representação binária**.
+<details>
+<summary>💾 <b>Parte II — Representação de números negativos</b></summary>
 
----
+- Representação de números negativos;
+- Sinal e magnitude;
+- Complemento de 1;
+- Complemento de 2;
+- Overflow e extensão de sinal;
+- Representação de números com quantidade limitada de bits.
 
-## 💻 Atividades
+</details>
+
+<details>
+<summary>⚙️ <b>Parte III — Representação computacional e precisão</b></summary>
+
+- Representação em ponto fixo;
+- Representação em ponto flutuante;
+- Épsilon de máquina e precisão numérica;
+- Erros de arredondamento e comparação de números reais;
+- Acumulação de pequenos erros numéricos;
+- Aproximação de números decimais em representação binária.
+
+</details>
+
+## 04. 💻 Laboratório prático
 
 A aula contou com atividades práticas envolvendo conversões numéricas e representação computacional.
 
+**Conversões entre bases**
+
 Foram realizadas atividades de conversão de números das bases binária, octal e hexadecimal para decimal, além da conversão de números decimais para outras bases, incluindo a estimativa da quantidade de algarismos necessários para cada representação.
 
-Também foi desenvolvida uma atividade sobre **representação de números negativos utilizando 8 bits**, envolvendo:
+**Representação de números negativos com 8 bits**
 
-* Representação em sinal e magnitude;
-* Representação em complemento de 1;
-* Representação em complemento de 2;
-* Conversão de um número binário em complemento de 2 para decimal;
-* Identificação de overflow em operações aritméticas;
-* Análise da representação do zero em complemento de 2.
+A atividade envolveu:
+
+- Representação em sinal e magnitude;
+- Representação em complemento de 1;
+- Representação em complemento de 2;
+- Conversão de um número binário em complemento de 2 para decimal;
+- Identificação de overflow em operações aritméticas;
+- Análise da representação do zero em complemento de 2.
+
+**Experimentos computacionais**
 
 Além das atividades, foram realizados experimentos em Python para observar erros de representação, arredondamento e acumulação de pequenas diferenças numéricas.
 
----
+## 05. 🚀 Notebook da aula
 
-## 📓 Google Colab
+<div align="center">
 
-O desenvolvimento completo da aula, incluindo os códigos, explicações, respostas, resultados e atividades práticas, está disponível no Google Colab:
+<img src="https://img.shields.io/badge/AMBIENTE-GOOGLE%20COLAB-0E7490?style=for-the-badge&logo=googlecolab&logoColor=white&labelColor=082F49"/>
 
-🔗 **[Abrir Aula 04 no Google Colab](https://colab.research.google.com/drive/1gFmaTCuY5EZTKuYm3FVEh1MvDGsxtnBy?usp=sharing)**
+<br/><br/>
 
----
+<a href="https://colab.research.google.com/drive/1gFmaTCuY5EZTKuYm3FVEh1MvDGsxtnBy?usp=sharing">
+<img src="https://img.shields.io/badge/▶%20ABRIR%20AULA%2004-NOTEBOOK%20INTERATIVO-0284C7?style=for-the-badge&logo=googlecolab&logoColor=white&labelColor=082F49" alt="Abrir Aula 04 no Google Colab"/>
+</a>
 
-## 📄 Relatório
+<br/><br/>
+
+<sub>Códigos · Explicações · Respostas · Resultados · Atividades práticas</sub>
+
+</div>
+
+## 06. 📄 Relatório
 
 O relatório apresenta uma visão geral dos conteúdos estudados na Aula 04, incluindo a introdução, os objetivos, os principais conceitos, as atividades realizadas e a conclusão sobre bases numéricas e representação computacional.
 
-📄 **[Abrir relatório da Aula 04](./Relatorio_Aula_04.pdf)**
+<div align="center">
 
----
+[![Relatório Aula 04](https://img.shields.io/badge/📄_CONSULTAR_RELATÓRIO-AULA_04-0E7490?style=for-the-badge&labelColor=082F49)](./Relatorio_Aula_04.pdf)
 
-## 📌 Organização da aula
+</div>
+
+## 07. 🧭 Percurso da aula
 
 A Aula 04 foi organizada em duas partes principais.
 
-Inicialmente, foram estudadas as bases numéricas e suas conversões, passando pela representação de números inteiros, fracionários e negativos, além de operações aritméticas e limitações relacionadas à quantidade de bits.
-
-Na sequência, o conteúdo avançou para a representação computacional de números, abordando ponto fixo, ponto flutuante, precisão, arredondamento e épsilon de máquina.
+| Etapa | Desenvolvimento |
+|---|---|
+| **01 — Bases numéricas** | Estudo dos sistemas numéricos e suas conversões |
+| **02 — Números inteiros e fracionários** | Representação e operações em diferentes bases |
+| **03 — Números negativos** | Sinal e magnitude, complemento de 1 e complemento de 2 |
+| **04 — Limitações de bits** | Overflow e extensão de sinal |
+| **05 — Representação computacional** | Ponto fixo e ponto flutuante |
+| **06 — Precisão numérica** | Épsilon de máquina e arredondamento |
+| **07 — Experimentos** | Acumulação de erros e aproximações binárias |
 
 Por fim, foram realizados experimentos para observar como pequenos erros de representação podem se acumular durante operações repetidas e como a quantidade de bits utilizada influencia a aproximação de números decimais.
 
----
+## 08. 🗃️ Arquivos e materiais
 
-## 📂 Arquivos da aula
+| Arquivo | Descrição |
+|---|---|
+| `README.md` | Informações e organização da aula |
+| `aproximacao_binaria_01.gif` | Animação ilustrativa |
+| `Relatorio_Aula_04.pdf` | Relatório da Aula 04 |
+| Google Colab | Códigos, atividades e resultados |
 
-* 📄 **README.md** — informações e organização da aula;
-* 📄 **Relatorio_Aula_04.pdf** — relatório da Aula 04;
-* 📓 **Google Colab** — códigos, atividades e resultados desenvolvidos durante a aula;
 ---
 
 <div align="center">
 
-### 📐 Cálculo Numérico
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F49,50:0284C7,100:22D3EE&height=4" width="75%"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=15&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=500&lines=FIM+DA+AULA+04;CADA+BIT+FAZ+DIFERENÇA!" alt="Encerramento da aula"/>
+
+### 📐 CÁLCULO NUMÉRICO
 
 **Aula 04 — Bases numéricas e representação computacional**
 
-<br>
+Victoria Barbosa · Turma NB
 
-🔗 **[⬅️ Voltar ao repositório principal](https://github.com/VictoriaBarbosa26/calculo-numerico/blob/main/README.md)**
+*Bacharelado em Ciência e Tecnologia — UNIFESP*
+
+<br/>
+
+[![Voltar ao repositório](https://img.shields.io/badge/⬅_VOLTAR_AO_REPOSITÓRIO-075985?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VictoriaBarbosa26/calculo-numerico/blob/main/README.md)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:082F49,40:075985,75:0284C7,100:22D3EE&height=100&section=footer" width="100%" alt="Rodapé azul"/>
 
 </div>
