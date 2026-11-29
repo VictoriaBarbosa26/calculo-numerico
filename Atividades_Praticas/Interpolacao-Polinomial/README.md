@@ -178,7 +178,7 @@ Por fim, a análise do fenômeno de Runge mostrou que aumentar o grau do polinô
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Abrir no Google Colab"/>
 </a>
 
-<br><br>
+<br>
 
 **Acesse o notebook completo no Google Colab.**
 
@@ -188,10 +188,12 @@ Por fim, a análise do fenômeno de Runge mostrou que aumentar o grau do polinô
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:500724,35:BE185D,70:EC4899,100:FBCFE8&height=100&section=footer"/>
-
 **VICTORIA BARBOSA**
 
 <sub>UNIFESP · Bacharelado em Ciência e Tecnologia · Cálculo Numérico</sub>
+
+<br>
+
+<img src="https://img.shields.io/badge/Feito%20com-Python%20%26%20dedicação-EC4899?style=flat-square"/>
 
 </div>
