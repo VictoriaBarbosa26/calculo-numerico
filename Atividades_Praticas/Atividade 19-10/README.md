@@ -1,17 +1,25 @@
- <div align="center">
+# 📘 Lista de Exercícios — Método de Gauss–Seidel
 
-# 📘 Lista de Exercícios
+<div align="center">
 
-### 📐 Cálculo Numérico
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,35:86198F,70:DB2777,100:F9A8D4&height=220&section=header&text=Lista%20de%20Exercícios&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cálculo%20Numérico%20%7C%20Método%20de%20Gauss-Seidel&descSize=15&descAlignY=60" width="100%"/>
 
-<img src="./calculo_numerico.gif" width="600px">
+<img src="https://img.shields.io/badge/UNIFESP-Universidade%20Federal-701A75?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TURMA-NB-A21CAF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PYTHON-Programação-DB2777?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE%20COLAB-Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
 
-<br>
+<br/>
 
-👩‍🎓 **Victoria Barbosa**  
-🏫 **Turma: NB**  
-🎓 **Bacharelado em Ciência e Tecnologia — UNIFESP**  
-📅 **Data: 19/10/2026**
+👩‍🎓 **Victoria Barbosa**
+
+🎓 **Bacharelado em Ciência e Tecnologia — UNIFESP**
+
+📅 **19/10/2026**
+
+<br/>
+
+<img src="./calculo_numerico.gif" width="600px"/>
 
 </div>
 
@@ -19,77 +27,74 @@
 
 ## 📖 Sobre a atividade
 
-A **Lista de Exercícios**, desenvolvida na disciplina de **Cálculo Numérico**, tem como objetivo aplicar o método iterativo de **Gauss–Seidel** para resolver um sistema linear.
+Aplicação do método iterativo de **Gauss–Seidel** para resolver sistemas lineares, analisando a convergência das aproximações e a evolução dos erros ao longo das iterações.
 
-A atividade aborda a análise da convergência do processo iterativo e a representação gráfica da evolução das aproximações e dos erros ao longo das iterações.
+## 🎯 Objetivos
 
----
+- 🧮 Resolver sistemas lineares pelo método de Gauss–Seidel;
+- 🔢 Calcular aproximações sucessivas das incógnitas;
+- 📊 Analisar a convergência do processo iterativo;
+- 📈 Representar graficamente a evolução das aproximações;
+- 📉 Acompanhar o comportamento dos erros;
+- 💻 Implementar o método utilizando Python.
 
-## 🎯 Objetivos da atividade
+## ⚙️ Etapas desenvolvidas
 
-* 🧮 Resolver sistemas lineares utilizando o método de Gauss–Seidel;
-* 🔢 Calcular aproximações sucessivas das incógnitas;
-* 📊 Analisar a convergência do processo iterativo;
-* 📈 Representar graficamente a evolução das aproximações;
-* 📉 Analisar o comportamento dos erros ao longo das iterações;
-* 💻 Utilizar Python para implementar o método e visualizar os resultados.
-
----
-
-## 📚 Conteúdo da atividade
-
-A atividade foi organizada nas seguintes etapas:
-
-* **Parte A — Método de Gauss–Seidel:** implementação do método iterativo para resolver um sistema linear;
-* **Parte B — Aproximações sucessivas:** cálculo e acompanhamento dos valores das incógnitas a cada iteração;
-* **Parte C — Análise da convergência:** observação do comportamento das aproximações durante o processo;
-* **Parte D — Análise dos erros:** cálculo e representação gráfica dos erros ao longo das iterações;
-* **Parte E — Síntese dos resultados:** interpretação dos gráficos e dos resultados obtidos.
-
----
-
-## 💻 Atividade no Google Colab
-
-O desenvolvimento da atividade, incluindo os códigos, cálculos, gráficos e resultados, está disponível no notebook:
-
-📓 **[Abrir Lista de Exercícios no Google Colab](https://colab.research.google.com/drive/1XPcgFSbAJCIQZft9WdfNJKsDSN6VZYDl?usp=sharing)**
-
----
-
-## ✍️ Atividade feita à mão e Resultados do Google Colab
-Os PDFs a seguir contém a resolução da **Lista de Exercícios de Cálculo Numérico**, realizada à mão e resultados dos códigos do google colab.
-
-📄 **[Abrir PDF da atividade feita à mão](./Atividade_feita_mao.pdf)**
-
-
-📄 **[Abrir PDF dos resultados do google colab](./atividade_resultado_colab.pdf)**
-
----
+| Parte | Conteúdo |
+|---|---|
+| A | Implementação do método de Gauss–Seidel |
+| B | Cálculo das aproximações sucessivas |
+| C | Análise da convergência |
+| D | Cálculo e representação gráfica dos erros |
+| E | Interpretação dos resultados |
 
 ## 🛠️ Ferramentas utilizadas
 
-* 🐍 **Python** — implementação do método e realização dos cálculos;
-* 📓 **Google Colab** — desenvolvimento e execução do código;
-* 📊 **NumPy e Matplotlib** — operações numéricas e geração dos gráficos.
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=python" height="50"/>
 
-## 📂 Arquivos da atividade
+<br/><br/>
 
-* 📄 **README.md** — informações e organização da atividade;
-* 📄 **Atividade_Lista_Exercicios.pdf** — PDF da atividade resolvida à mão;
-* 🖼️ **graficos.png** — representação gráfica das aproximações e dos erros.
+<img src="https://img.shields.io/badge/NumPy-Cálculos-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-Gráficos-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Google%20Colab-Execução-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+
+</div>
+
+## 📂 Acesso à atividade
+
+<div align="center">
+
+[![ABRIR NOTEBOOK NO GOOGLE COLAB](https://img.shields.io/badge/📓_ABRIR_NOTEBOOK_NO_GOOGLE_COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1XPcgFSbAJCIQZft9WdfNJKsDSN6VZYDl?usp=sharing)
+
+<br/>
+
+[![RESOLUÇÃO À MÃO](https://img.shields.io/badge/✍️_RESOLUÇÃO_À_MÃO-A21CAF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Atividade_feita_mao.pdf)
+
+<br/>
+
+[![RESULTADOS DO COLAB](https://img.shields.io/badge/📊_RESULTADOS_DO_GOOGLE_COLAB-701A75?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./atividade_resultado_colab.pdf)
+
+</div>
+
+### 📁 Arquivos
+
+- 📄 `README.md` — documentação da atividade;
+- 📄 `Atividade_feita_mao.pdf` — resolução manual;
+- 📄 `atividade_resultado_colab.pdf` — resultados obtidos no Colab;
+- 🖼️ `graficos.png` — representação das aproximações e dos erros.
 
 ---
 
 <div align="center">
 
-### 📐 Cálculo Numérico
+### 💗 Matemática, programação e aprendizado contínuo.
 
 **Lista de Exercícios — 19/10/2026**
 
-<br>
+[![VOLTAR À SEÇÃO DE ATIVIDADES](https://img.shields.io/badge/⬅️_VOLTAR_À_SEÇÃO_DE_ATIVIDADES-701A75?style=for-the-badge&logo=github&logoColor=white)](../README.md)
 
-🔗 **[⬅️ Voltar à seção de atividades](../README.md)**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F9A8D4,50:DB2777,100:3B0764&height=120&section=footer" width="100%"/>
 
 </div>
