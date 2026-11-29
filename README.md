@@ -352,38 +352,22 @@ Cada algoritmo implementado representa mais do que um resultado: representa a co
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=17&amp;duration=3500&amp;pause=1200&amp;color=64FFDA&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Transformando+matem%C3%A1tica+em+algoritmos.;Transformando+algoritmos+em+solu%C3%A7%C3%B5es.;Um+passo+de+cada+vez." alt="Mensagem final animada"/>
 
-</div>
-
----
-
----
-
-<div align="center">
-
-### 🎞️ CÁLCULO NUMÉRICO
-
-<img src="./cn.gif" width="520" alt="Animação de Cálculo Numérico"/>
-
 <br/><br/>
 
-**Victoria Barbosa — Turma NB**
+**VICTORIA BARBOSA**
 
-Bacharelado em Ciência e Tecnologia
-
-Universidade Federal de São Paulo — UNIFESP
+Bacharelado em Ciência e Tecnologia — UNIFESP
 
 <br/>
 
-<sub>Repositório acadêmico desenvolvido para acompanhamento, documentação e aplicação prática dos conteúdos da disciplina.</sub>
-
-<br/><br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-VictoriaBarbosa26-0A192F?style=for-the-badge&logo=github&logoColor=64FFDA)](https://github.com/VictoriaBarbosa26)
+[![GitHub](https://img.shields.io/badge/MEU%20PERFIL-GITHUB-0A192F?style=for-the-badge&amp;logo=github&amp;logoColor=64FFDA)](https://github.com/VictoriaBarbosa26)
 
 <br/>
 
-<a href="https://github.com/VictoriaBarbosa26/calculo-numerico">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020C1B,50:0A192F,100:1D4ED8&height=120&section=footer" width="100%" alt="Rodapé"/>
-</a>
+<sub>Repositório acadêmico de Cálculo Numérico · Turma NB</sub>
 
 </div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:020C1B,50:0A192F,100:1D4ED8&amp;height=120&amp;section=footer" width="100%" alt="Rodapé"/>
