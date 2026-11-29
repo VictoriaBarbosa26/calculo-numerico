@@ -1,35 +1,54 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06142E,35:0B3D70,70:087EA4,100:00D4FF&height=230&section=header&text=Atividades%20Pr%C3%A1ticas&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=C%C3%A1lculo%20Num%C3%A9rico%20%7C%20UNIFESP&descSize=18&descAlignY=60" width="100%"/>
-
-# 📘 Cálculo Numérico
-
-### Bacharelado em Ciência e Tecnologia
-
-<img src="https://img.shields.io/badge/UNIFESP-Universidade%20Federal-123E73?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TURMA-NB-0077B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PROGRAMAÇÃO-Python-00A6C8?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/AMBIENTE-Google%20Colab-164E80?style=for-the-badge&logo=googlecolab&logoColor=white"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,15:071B3A,35:063B70,60:087EA4,80:00B4D8,100:67E8F9&height=300&section=header&text=ATIVIDADES%20PRÁTICAS&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=CÁLCULO%20NUMÉRICO%20%7C%20UNIFESP&descSize=19&descAlignY=57" width="100%"/>
 
 <br/>
 
-👩‍🎓 **Victoria Barbosa**
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Bem-vindo(a)+ao+repositório+de+atividades!;Métodos+numéricos+em+ação.;Cada+atividade,+um+novo+desafio.;Da+resolução+ao+resultado!" alt="Animação de apresentação"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/✦-REPOSITÓRIO%20ACADÊMICO-0E7490?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/UNIFESP-BCT-075985?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/TURMA-NB-0284C7?style=for-the-badge&labelColor=020617"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE%20COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+<br/><br/>
+
+**Victoria Barbosa**
+
+*Bacharelado em Ciência e Tecnologia*
 
 </div>
 
 ---
 
-## 📖 Sobre as atividades
+<div align="center">
 
-Este espaço reúne as **atividades práticas desenvolvidas na disciplina de Cálculo Numérico**, ao longo do semestre, no curso de Bacharelado em Ciência e Tecnologia da UNIFESP.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:075985,100:06B6D4&height=2&section=header" width="65%"/>
 
-As atividades têm como proposta aplicar os conceitos estudados em sala de aula na resolução de problemas matemáticos e computacionais, utilizando principalmente **Python e Google Colab**.
+### ◈ UM REPOSITÓRIO. DIVERSAS ATIVIDADES. UM SEMESTRE DE APRENDIZADO. ◈
 
-Cada trabalho representa uma oportunidade de explorar métodos numéricos, desenvolver algoritmos, realizar cálculos, analisar resultados e compreender como as ferramentas computacionais podem auxiliar na solução de problemas.
+</div>
 
-## 🧮 O que será desenvolvido?
+## 📘  Sobre este repositório
 
-Ao longo das atividades, serão trabalhados diferentes aspectos do Cálculo Numérico:
+Este espaço foi criado para reunir e organizar as **atividades práticas desenvolvidas na disciplina de Cálculo Numérico**, ao longo do semestre, no curso de Bacharelado em Ciência e Tecnologia da Universidade Federal de São Paulo (UNIFESP).
+
+Aqui estão documentados os trabalhos realizados durante a disciplina, desde os cálculos e procedimentos matemáticos até suas implementações computacionais e análises dos resultados.
+
+Cada atividade possui sua própria pasta, permitindo acessar separadamente os materiais, códigos, resoluções, gráficos e demais conteúdos desenvolvidos.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=65&text=O%20QUE%20VOCÊ%20ENCONTRA%20AQUI%3F&fontSize=22&fontColor=22D3EE&fontAlign=50&animation=fadeIn" width="100%"/>
+
+</div>
 
 <details>
 <summary>🔢 <b>Cálculos e métodos numéricos</b></summary>
@@ -59,23 +78,28 @@ Estudo dos erros envolvidos nos cálculos computacionais, considerando aproxima�
 
 </details>
 
-## 📂 Organização do repositório
+---
 
-As atividades estão distribuídas em pastas próprias, permitindo localizar facilmente os respectivos materiais e acompanhar o desenvolvimento dos trabalhos.
+## 🗂️ Estrutura dos trabalhos
 
-Cada pasta poderá conter:
-
-- 📝 Enunciados e materiais de apoio;
-- 💻 Códigos e implementações em Python;
-- 📐 Cálculos e desenvolvimento das resoluções;
-- 📈 Gráficos, tabelas e resultados obtidos;
-- 📚 Explicações e análises das atividades.
-
-## 🛠️ Ferramentas utilizadas
+As atividades estão distribuídas em pastas próprias, facilitando a localização e consulta de cada trabalho.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,github" height="55"/>
+| 📁 Materiais | 📝 Conteúdo |
+|:---:|:---|
+| **Enunciados** | Propostas e materiais de apoio |
+| **Resoluções** | Cálculos e desenvolvimento das soluções |
+| **Códigos** | Implementações computacionais em Python |
+| **Resultados** | Gráficos, tabelas e análises |
+
+</div>
+
+## ⚙️ Ferramentas utilizadas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,github,vscode&theme=dark" height="65"/>
 
 <br/><br/>
 
@@ -90,17 +114,17 @@ Cada pasta poderá conter:
 
 Este repositório será atualizado continuamente conforme novas atividades forem propostas e desenvolvidas.
 
-A organização dos materiais busca manter um histórico dos exercícios realizados, dos métodos aplicados e dos conhecimentos construídos durante a disciplina.
-
-> 💡 **Cada atividade representa mais uma etapa do aprendizado e da aplicação prática dos métodos numéricos.**
-
----
+A ideia é manter um histórico organizado dos trabalhos realizados, registrar os métodos aplicados e acompanhar a evolução do aprendizado durante a disciplina.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D4FF,50:087EA4,100:06142E&height=3&section=header" width="85%"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cada+atividade+é+uma+nova+experiência.;Cada+método+traz+um+novo+aprendizado.;Cálculo+Numérico+na+prática!" alt="Mensagem animada"/>
 
-### 💙 Matemática, programação e aprendizado contínuo.
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:087EA4,100:020617&height=3&section=header" width="85%"/>
+
+### 💠 MATEMÁTICA EM PRÁTICA. CONHECIMENTO EM CONSTRUÇÃO.
 
 **Victoria Barbosa — Turma NB**
 
@@ -110,10 +134,6 @@ Bacharelado em Ciência e Tecnologia
 
 <br/>
 
-[![Voltar ao repositório principal](https://img.shields.io/badge/⬅️_VOLTAR_AO_REPOSITÓRIO_PRINCIPAL-123E73?style=for-the-badge&logo=github&logoColor=white)](../README.md)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0B3D70,100:06142E&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:67E8F9,20:0891B2,55:075985,80:071B3A,100:020617&height=150&section=footer" width="100%"/>
 
 </div>
