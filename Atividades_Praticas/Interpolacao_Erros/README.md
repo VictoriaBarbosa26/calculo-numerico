@@ -1,4 +1,4 @@
-# 🌡️ Tarefa Investigativa — Erros em Métodos de Interpolação
+# 🌡️ Tarefa Investigativa - Erros em Métodos de Interpolação
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:0d9488,100:5eead4&height=180&section=header&text=Interpolação&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Análise%20de%20erros%20e%20métodos&descAlignY=60&descSize=16)
 
