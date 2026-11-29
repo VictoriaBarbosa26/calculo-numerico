@@ -1,16 +1,25 @@
- <div align="center">
+# 📘 Atividade Prática III — Métodos para Encontrar Raízes
 
-# 📘 Atividade Prática III
+<div align="center">
 
-### 📐 Cálculo Numérico
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,35:047857,70:0D9488,100:67E8F9&height=220&section=header&text=Atividade%20Prática%20III&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Bisseção%20%7C%20Newton%20%7C%20Secante&descSize=17&descAlignY=60" width="100%"/>
 
-<img src="./calculo_numerico.gif" width="600px">
+<img src="https://img.shields.io/badge/UNIFESP-Universidade%20Federal-065F46?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TURMA-NB-0D9488?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PYTHON-Programação-14B8A6?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TRABALHO-Em%20Trio-0891B2?style=for-the-badge"/>
 
-<br>
+<br/>
 
-👩‍🎓 **Integrantes:** David Renato Silva Geraldi, Felipe Yuta Ueno e Victoria Antonia Brito Barbosa  
-🏫 **Turma: NB**  
+👩‍🎓 **Integrantes**
+
+David Renato Silva Geraldi · Felipe Yuta Ueno · Victoria Antonia Brito Barbosa
+
 🎓 **Bacharelado em Ciência e Tecnologia — UNIFESP**
+
+<br/>
+
+<img src="./calculo_numerico.gif" width="600px"/>
 
 </div>
 
@@ -18,92 +27,80 @@
 
 ## 📖 Sobre a atividade
 
-A **Atividade Prática III** foi desenvolvida em trio na disciplina de **Cálculo Numérico**, com foco no estudo e na implementação de três métodos numéricos para encontrar raízes de funções: **método da bisseção, método de Newton e método da secante**.
+Desenvolvimento e comparação de três métodos numéricos para encontrar raízes de funções: **Bisseção, Newton e Secante**.
 
-Por meio de implementações em Python, foram analisados o funcionamento de cada método, suas aproximações sucessivas e os critérios utilizados para determinar a convergência dos resultados.
+A atividade utiliza implementações em Python para analisar aproximações sucessivas, convergência, critérios de parada e possíveis situações de falha. Também inclui uma tabela comparativa e animações para visualizar o comportamento dos métodos.
 
-A atividade também envolveu a comparação dos resultados obtidos, a organização de uma tabela e a criação de animações em GIF para representar visualmente o comportamento dos métodos.
+## 🎯 Objetivos
 
----
+- 🧮 Compreender e implementar os três métodos numéricos;
+- 🔎 Analisar as aproximações sucessivas;
+- 📊 Comparar os resultados obtidos;
+- 🎯 Aplicar critérios de parada e tolerância;
+- ⚠️ Identificar situações de falha e problemas de convergência;
+- 📈 Organizar os resultados em uma tabela comparativa;
+- 🎞️ Representar os métodos por meio de animações.
 
-## 🎯 Objetivos da atividade
+## 📐 Métodos estudados
 
-* 🧮 Compreender o funcionamento dos métodos da bisseção, de Newton e da secante;
-* 📐 Implementar os três métodos utilizando Python;
-* 🔎 Analisar as aproximações sucessivas na busca por raízes;
-* 📊 Comparar os resultados obtidos pelos diferentes métodos;
-* 🎯 Aplicar critérios de parada baseados na diferença entre aproximações e no resíduo;
-* ⚠️ Identificar situações de falha durante as iterações;
-* 🔁 Compreender as condições necessárias para a convergência;
-* 📈 Organizar os resultados em uma tabela comparativa;
-* 🎞️ Desenvolver animações em GIF para visualizar o comportamento dos métodos.
-
----
-
-## 📚 Métodos estudados
-
-A atividade abordou os seguintes métodos:
-
-* **Método da Bisseção:** utiliza um intervalo que contém uma raiz e realiza sucessivas divisões ao meio para aproximar sua localização;
-* **Método de Newton:** utiliza a derivada da função para calcular novas aproximações a partir de um ponto inicial;
-* **Método da Secante:** utiliza duas aproximações anteriores para estimar a raiz, sem exigir o cálculo explícito da derivada.
-
----
+| Método | Funcionamento |
+|---|---|
+| **Bisseção** | Divide sucessivamente ao meio um intervalo que contém uma raiz. |
+| **Newton** | Utiliza a derivada da função para calcular novas aproximações. |
+| **Secante** | Utiliza duas aproximações anteriores, sem exigir a derivada explícita. |
 
 ## 🎯 Critérios de parada
 
-Em todos os métodos, foi adotado um critério de convergência que exige o atendimento simultâneo de duas condições:
+A convergência exige o atendimento simultâneo de duas condições:
 
-* 📏 **Diferença entre aproximações sucessivas:** a diferença entre dois valores consecutivos deve ser menor que a tolerância definida;
-* 📉 **Resíduo:** o valor absoluto da função na nova aproximação também deve ser menor que a tolerância.
+- 📏 Diferença entre aproximações sucessivas menor que a tolerância;
+- 📉 Valor absoluto do resíduo da função menor que a tolerância.
 
-Na bisseção, a diferença entre aproximações corresponde à metade do comprimento do intervalo atual.
-
-Também foram implementadas condições de interrupção para situações em que o método não pode continuar adequadamente, como ausência de mudança de sinal no intervalo da bisseção, derivada próxima de zero no método de Newton, denominador próximo de zero na secante, valores não finitos ou limite máximo de iterações atingido.
-
----
-
-## 📐 Atividade no Mathcha
-
-A elaboração e organização da atividade estão disponíveis no Mathcha:
-
-🔗 **[Abrir Atividade Prática III no Mathcha](https://www.mathcha.io/editor/nkkWxh7QSeWtPWpV9wsN0qQ1zUKW0BXsE8WEpk)**
-
----
-
-## 📓 Atividade no Google Colab
-
-O notebook completo, contendo as implementações, aplicações, tabela de resultados e animações, está disponível no Google Colab:
-
-🔗 **[Abrir Atividade Prática III no Google Colab](https://colab.research.google.com/drive/1VJxYoJcu0_V5JBlrzxgTKCmfz2WOL2lG)**
-
----
+Também foram consideradas condições de interrupção, como ausência de mudança de sinal, derivada ou denominador próximo de zero, valores não finitos e limite máximo de iterações.
 
 ## 🛠️ Ferramentas utilizadas
 
-* 🐍 **Python** — implementação dos métodos numéricos;
-* 📓 **Google Colab** — desenvolvimento e execução do notebook;
-* 📊 **Bibliotecas matemáticas e gráficas** — cálculos, análise e visualização dos resultados;
-* 🎞️ **GIF** — representação animada dos métodos.
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=python" height="50"/>
 
-## 📂 Arquivos da atividade
+<br/><br/>
 
-* 📄 **README.md** — informações e organização da atividade;
-* 📐 **Mathcha** — elaboração e apresentação do trabalho;
-* 📓 **Notebook Google Colab** — implementações, aplicações, tabela de resultados e animações.
+<img src="https://img.shields.io/badge/Python-Implementação-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Colab-Execução-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/Mathcha-Elaboração-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/GIF-Animações-0D9488?style=flat-square"/>
+
+</div>
+
+## 📂 Acesso à atividade
+
+<div align="center">
+
+[![ABRIR NO MATHCHA](https://img.shields.io/badge/📐_ABRIR_ATIVIDADE_NO_MATHCHA-0891B2?style=for-the-badge)](https://www.mathcha.io/editor/nkkWxh7QSeWtPWpV9wsN0qQ1zUKW0BXsE8WEpk)
+
+<br/>
+
+[![ABRIR NOTEBOOK NO GOOGLE COLAB](https://img.shields.io/badge/📓_ABRIR_NOTEBOOK_NO_GOOGLE_COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1VJxYoJcu0_V5JBlrzxgTKCmfz2WOL2lG)
+
+</div>
+
+### 📁 Materiais
+
+- 📄 `README.md` — documentação da atividade;
+- 📐 Mathcha — elaboração e apresentação do trabalho;
+- 📓 Google Colab — implementações, aplicações, tabela e animações.
 
 ---
 
 <div align="center">
 
-### 📐 Cálculo Numérico
+### 💚 Matemática, programação e métodos numéricos.
 
-**Atividade Prática III — Métodos da Bisseção, de Newton e da Secante**
+**Atividade Prática III — Bisseção, Newton e Secante**
 
-<br>
+[![VOLTAR À SEÇÃO DE ATIVIDADES](https://img.shields.io/badge/⬅️_VOLTAR_À_SEÇÃO_DE_ATIVIDADES-065F46?style=for-the-badge&logo=github&logoColor=white)](../README.md)
 
-🔗 **[⬅️ Voltar à seção de atividades](../README.md)**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:67E8F9,50:0D9488,100:022C22&height=120&section=footer" width="100%"/>
 
 </div>
