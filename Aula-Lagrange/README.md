@@ -116,7 +116,6 @@ O desenvolvimento foi realizado no **Google Colab**, reunindo as explicações t
 <br><br>
 
 <a href="https://colab.research.google.com/drive/1ddtx1fq4G5Wl4U33zG11bHVMnMVdcaJE?usp=sharing">
-<img src="https://img.shields.io/badge/▶%20EXECUTAR-INTERATIVO-8B5CF6?style=for-the-badge"/>
 </a>
 
 </div>
