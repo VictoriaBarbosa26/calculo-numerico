@@ -171,7 +171,7 @@ O relatório reúne os conteúdos teóricos estudados, as explicações sobre o 
 
 <div align="center">
 
-<a href="./Relatorio_Continuacao_Interpolacao_Numerica.pdf">
+<a href="./Relatorio_Lagrange_Continuacao.pdf">
 <img src="https://img.shields.io/badge/📄%20ABRIR-RELAT%C3%93RIO%20DA%20AULA-6D28D9?style=for-the-badge"/>
 </a>
 
