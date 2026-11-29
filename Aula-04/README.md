@@ -1,20 +1,19 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F49,35:075985,70:0284C7,100:22D3EE&height=190&section=header&text=AULA%2004&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=BASES%20NUMÉRICAS%20%26%20REPRESENTAÇÃO%20COMPUTACIONAL&descSize=13&descAlignY=65" width="100%" alt="Aula 04 — Bases numéricas e representação computacional"/>
+<div align="center">
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:082F49,30:075985,65:0284C7,100:22D3EE&amp;height=210&amp;section=header&amp;text=AULA%2004&amp;fontSize=55&amp;fontColor=FFFFFF&amp;animation=twinkling&amp;fontAlignY=36&amp;desc=BASES%20NUM%C3%89RICAS%20%7C%20REPRESENTA%C3%87%C3%83O%20COMPUTACIONAL&amp;descSize=14&amp;descAlignY=64" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=67E8F9&center=true&vCenter=true&width=650&lines=DO+DECIMAL+AO+BINÁRIO;COMO+OS+COMPUTADORES+REPRESENTAM+NÚMEROS;BITS%2C+PRECISÃO+E+ARREDONDAMENTO" alt="Animação da aula"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CÁLCULO%20NUMÉRICO-AULA%2004-0E7490?style=for-the-badge&labelColor=082F49"/>
-<img src="https://img.shields.io/badge/UNIFESP-BCT-0284C7?style=for-the-badge&labelColor=082F49"/>
-<img src="https://img.shields.io/badge/TURMA-NB-22D3EE?style=for-the-badge&labelColor=082F49"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&amp;weight=700&amp;size=16&amp;duration=2600&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=BASES+NUM%C3%89RICAS;REPRESENTA%C3%87%C3%83O+COMPUTACIONAL;PRECIS%C3%83O+E+ARREDONDAMENTO" alt="Animação da aula"/>
 
 <br/><br/>
 
-<img src="./aproximacao_binaria_01.gif" width="600px" alt="Aproximação binária"/>
+<img src="https://img.shields.io/badge/C%C3%81LCULO%20NUM%C3%89RICO-AULA%2004-0284C7?style=for-the-badge&amp;labelColor=082F49"/>
+<img src="https://img.shields.io/badge/UNIFESP-BCT-075985?style=for-the-badge&amp;labelColor=082F49"/>
+<img src="https://img.shields.io/badge/TURMA-NB-22D3EE?style=for-the-badge&amp;labelColor=082F49"/>
+
+<br/><br/>
+
+<img src="./aproximacao_binaria_01.gif" width="560px" alt="Aproximação binária"/>
 
 <br/><br/>
 
@@ -124,12 +123,12 @@ Além das atividades, foram realizados experimentos em Python para observar erro
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/AMBIENTE-GOOGLE%20COLAB-0E7490?style=for-the-badge&logo=googlecolab&logoColor=white&labelColor=082F49"/>
+<img src="https://img.shields.io/badge/AMBIENTE-GOOGLE%20COLAB-0E7490?style=for-the-badge&amp;logo=googlecolab&amp;logoColor=white&amp;labelColor=082F49"/>
 
 <br/><br/>
 
 <a href="https://colab.research.google.com/drive/1gFmaTCuY5EZTKuYm3FVEh1MvDGsxtnBy?usp=sharing">
-<img src="https://img.shields.io/badge/▶%20ABRIR%20AULA%2004-NOTEBOOK%20INTERATIVO-0284C7?style=for-the-badge&logo=googlecolab&logoColor=white&labelColor=082F49" alt="Abrir Aula 04 no Google Colab"/>
+<img src="https://img.shields.io/badge/▶%20ABRIR%20AULA%2004-NOTEBOOK%20INTERATIVO-0284C7?style=for-the-badge&amp;logo=googlecolab&amp;logoColor=white&amp;labelColor=082F49" alt="Abrir Aula 04 no Google Colab"/>
 </a>
 
 <br/><br/>
@@ -177,11 +176,11 @@ Por fim, foram realizados experimentos para observar como pequenos erros de repr
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F49,50:0284C7,100:22D3EE&height=4" width="75%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:082F49,50:0284C7,100:22D3EE&amp;height=4" width="75%"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=15&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=500&lines=FIM+DA+AULA+04;CADA+BIT+FAZ+DIFERENÇA!" alt="Encerramento da aula"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=15&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=FIM+DA+AULA+04;CADA+BIT+FAZ+DIFEREN%C3%87A!" alt="Encerramento da aula"/>
 
 ### 📐 CÁLCULO NUMÉRICO
 
@@ -193,10 +192,10 @@ Victoria Barbosa · Turma NB
 
 <br/>
 
-[![Voltar ao repositório](https://img.shields.io/badge/⬅_VOLTAR_AO_REPOSITÓRIO-075985?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VictoriaBarbosa26/calculo-numerico/blob/main/README.md)
+[![Voltar ao repositório](https://img.shields.io/badge/⬅_VOLTAR_AO_REPOSIT%C3%93RIO-075985?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/VictoriaBarbosa26/calculo-numerico/blob/main/README.md)
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:082F49,40:075985,75:0284C7,100:22D3EE&height=100&section=footer" width="100%" alt="Rodapé azul"/>
+<img src="https://capsule-render.vercel.app/api?type=wave&amp;color=0:082F49,40:075985,75:0284C7,100:22D3EE&amp;height=100&amp;section=footer" width="100%" alt="Rodapé azul"/>
 
 </div>
